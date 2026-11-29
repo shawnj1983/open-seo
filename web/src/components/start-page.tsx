@@ -109,23 +109,8 @@ export function StartLandingPage({ angle }: { angle: StartAngle }) {
   return (
     <div className="itc-start">
       <header className="itc-start-bar">
-        <span className="itc-start-logo">OpenSEO</span>
-        {/* Most people tapping an ad aren't developers, so the badge says who
-            backs us. The open-source ad promises an open-source tool, so its
-            page shows the repo's stars instead. */}
-        <span className="itc-start-badge">
-          {angle === "open-source" ? (
-            <>
-              <IconStar />
-              26k+ GitHub stars
-            </>
-          ) : (
-            <>
-              <img src="/y-combinator.svg" alt="" width={16} height={16} />
-              Backed by Y Combinator
-            </>
-          )}
-        </span>
+        <span className="itc-start-logo">Alfred SEO</span>
+        <span className="itc-start-badge">Alfred Automations Hub</span>
       </header>
 
       <section className="itc-start-hero">
@@ -221,7 +206,7 @@ export function StartLandingPage({ angle }: { angle: StartAngle }) {
             </p>
             <div className="itc-start-price-cards">
               <div>
-                <span className="itc-start-price-name">OpenSEO</span>
+                <span className="itc-start-price-name">Alfred SEO</span>
                 <span className="itc-start-price-amount">
                   $10<span>/mo</span>
                 </span>
@@ -367,17 +352,6 @@ function useStickyCta(
   }, [hero, closing]);
 
   return shown;
-}
-
-function IconStar() {
-  return (
-    <svg width={13} height={13} viewBox="0 0 24 24" aria-hidden="true">
-      <path
-        fill="var(--orange)"
-        d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"
-      />
-    </svg>
-  );
 }
 
 function IconGoogle() {

@@ -596,7 +596,7 @@ function document(
     language: "en-US",
     info: {
       title: report.title,
-      author: "OpenSEO",
+      author: "Alfred SEO",
       subject: `SEO report for ${report.site}`,
     },
     defaultStyle: {
@@ -641,7 +641,7 @@ function document(
       fontSize: 8,
       color: MUTED,
       columns: [
-        { text: `SEO report for ${report.site}, by OpenSEO` },
+        { text: `SEO report for ${report.site}, by Alfred SEO` },
         { text: `Page ${page} of ${pages}`, alignment: "right" },
       ],
     }),
@@ -649,7 +649,7 @@ function document(
       {
         columns: [
           {
-            text: "OpenSEO",
+            text: "Alfred SEO",
             link: "https://openseo.so/",
             fontSize: 15,
             bold: true,
@@ -718,7 +718,7 @@ function document(
                     border: [true, true, false, true],
                     stack: [
                       {
-                        text: "Track these keywords in OpenSEO",
+                        text: "Track these keywords in Alfred SEO",
                         fontSize: 12,
                         bold: true,
                       },

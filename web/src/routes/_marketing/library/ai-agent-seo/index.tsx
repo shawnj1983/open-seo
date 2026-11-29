@@ -64,7 +64,7 @@ export const Route = createFileRoute("/_marketing/library/ai-agent-seo/")({
       description:
         "Four strategies for running SEO through an AI assistant: connect the MCP and run the first five prompts, decide what a schedule does and what stays with a person, keep the brief human, and make a good run repeatable with skills, memory and a trace. Each includes a workflow and an OpenSEO MCP prompt.",
       path: PATH,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: AiAgentSeoLibraryPage,
 });

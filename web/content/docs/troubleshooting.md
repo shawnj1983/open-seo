@@ -35,4 +35,4 @@ description: "Where to find fixes for connection, sign-in, site audit, rank trac
 
 ## Still stuck?
 
-Email [support@openseo.so](mailto:support@openseo.so) with what you tried, the step that failed, and the error message. Don't include passwords, API keys, or sign-in codes.
+Email [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me) with what you tried, the step that failed, and the error message. Don't include passwords, API keys, or sign-in codes.

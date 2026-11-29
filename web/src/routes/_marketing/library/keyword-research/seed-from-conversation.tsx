@@ -45,7 +45,7 @@ export const Route = createFileRoute(
         "Seed Keywords from Customer Conversations (Keyword Research Without a Paid Tool)",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

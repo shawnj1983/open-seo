@@ -56,7 +56,7 @@ export const Route = createFileRoute(
       title: "Skills, Memory and the Trace: Make the Good Run Repeatable",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

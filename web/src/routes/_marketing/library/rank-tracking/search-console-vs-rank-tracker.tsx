@@ -55,7 +55,7 @@ export const Route = createFileRoute(
       title: "Is Search Console a Rank Tracker? Where the Free Data Stops",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

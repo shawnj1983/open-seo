@@ -45,7 +45,7 @@ export const Route = createFileRoute(
         "Keyword Clustering: Turn a Keyword List into Topical Hubs (and Fix Cannibalization)",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

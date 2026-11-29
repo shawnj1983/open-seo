@@ -14,7 +14,7 @@ export const Route = createFileRoute("/_marketing/website-traffic-checker")({
       description:
         "Estimate any website's organic traffic, keyword count, and traffic value, with its top keywords and pages. Compare two domains. No signup, no email.",
       path: TOOL.path,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: WebsiteTrafficCheckerPage,
 });

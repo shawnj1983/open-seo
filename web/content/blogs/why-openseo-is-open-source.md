@@ -1,7 +1,7 @@
 ---
 title: "The Future of SEO Software Is Open Source"
 description: "Open source puts the power into the hands of the users. It forces companies to price their services fairly and act in the best interest of the community."
-author: "Ben Senescu"
+author: "Alfred Automations Hub"
 date: "2026-11-12"
 ---
 

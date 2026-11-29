@@ -3,8 +3,8 @@ import { useState } from "react";
 import { buildPageSeo } from "@/lib/seo";
 import { SocialLinks } from "@/components/social-links";
 
-const SUPPORT_EMAIL = "support@openseo.so";
-const PRIVACY_EMAIL = "privacy@openseo.so";
+const SUPPORT_EMAIL = "alfredautomationhub.me@proton.me";
+const PRIVACY_EMAIL = "alfredautomationhub.me@proton.me";
 const DISCORD_URL = "https://discord.gg/c9uGs3cFXr";
 const GITHUB_ISSUES_URL = "https://github.com/every-app/open-seo/issues";
 
@@ -13,9 +13,9 @@ export const Route = createFileRoute("/_marketing/support")({
     buildPageSeo({
       title: "Support",
       description:
-        "Get help with OpenSEO, share feedback, or report an issue by email, Discord, or GitHub.",
+        "Get help with Alfred SEO, share feedback, or report an issue by email, Discord, or GitHub.",
       path: "/support",
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: SupportPage,
 });
@@ -40,7 +40,7 @@ function SupportPage() {
         </h1>
         <p className="mt-5 max-w-2xl text-lg leading-8 text-[var(--color-brand-muted)]">
           We want to talk to you! We&apos;re super open to feedback and want to
-          learn how you work so we can make OpenSEO better.
+          learn how you work so we can make Alfred SEO better.
         </p>
       </header>
 
@@ -102,10 +102,10 @@ function SupportPage() {
 
       <section className="mt-10 border-t border-[var(--color-border-subtle)] pt-8">
         <h2 className="text-xl font-semibold tracking-tight text-neutral-950">
-          Follow OpenSEO
+          Contact Alfred Automations Hub
         </h2>
         <p className="mt-2 text-sm leading-6 text-[var(--color-brand-muted)]">
-          Keep up with OpenSEO on social media.
+          Public contact for Alfred SEO.
         </p>
         <div className="mt-3 text-sm text-neutral-700">
           <SocialLinks />

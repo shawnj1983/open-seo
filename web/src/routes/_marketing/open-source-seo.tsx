@@ -17,7 +17,7 @@ export const Route = createFileRoute("/_marketing/open-source-seo")({
       title: openSourceSeoFrontmatter.title,
       description: openSourceSeoFrontmatter.description,
       path: "/open-source-seo",
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
       ogType: "article",
     }),
   component: OpenSourceSeoPage,

@@ -1,11 +1,11 @@
 {
   "name": "openseo",
   "owner": {
-    "name": "Every App, Inc",
-    "email": "support@openseo.so"
+    "name": "Alfred Automations Hub",
+    "email": "alfredautomationhub.me@proton.me"
   },
   "metadata": {
-    "description": "OpenSEO's official plugin marketplace for Grok Bot and Cursor."
+    "description": "Alfred SEO plugin marketplace from Alfred Automations Hub."
   },
   "plugins": [
     {

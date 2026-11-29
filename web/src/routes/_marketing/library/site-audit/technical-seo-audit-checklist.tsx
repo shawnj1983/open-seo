@@ -56,7 +56,7 @@ export const Route = createFileRoute(
       title: "The Technical SEO Audit Checklist That Ends in Fixes",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

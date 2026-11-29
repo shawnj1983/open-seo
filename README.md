@@ -1,22 +1,24 @@
-# OpenSEO
+# Alfred SEO
 
-> Open source alternative to Semrush and Ahrefs
+> An Alfred Automations Hub fork of the open source alternative to Semrush and Ahrefs
 
-OpenSEO is an SEO tool for _the people_. If tools like Semrush or Ahrefs are too expensive or bloated, OpenSEO is a pay-as-you-go alternative that you actually control.
+Alfred SEO is an SEO tool from Alfred Automations Hub. If tools like Semrush or Ahrefs are too expensive or bloated, Alfred SEO is a pay-as-you-go alternative that you actually control.
+
+Alfred SEO is a fork of [every-app/open-seo](https://github.com/every-app/open-seo), used under the MIT License. The upstream copyright notice in `LICENSE` is unchanged.
 
 > All-in-one SEO tool for you and your AI agent.
 
-Connect with any agent like Claude Code, OpenClaw or Hermes. We have pre-built skills, but you can build your own to tailor OpenSEO to your needs.
+Connect with any agent like Claude Code, OpenClaw or Hermes. Pre-built skills are included, and you can build your own to tailor Alfred SEO to your needs.
 
-<img width="100%" alt="openseo-keyword-research" src="https://github.com/user-attachments/assets/8ebdc439-3e72-41ab-8bde-8cda771ef2e8" />
+Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
+
+<img width="100%" alt="Alfred SEO keyword research" src="https://github.com/user-attachments/assets/8ebdc439-3e72-41ab-8bde-8cda771ef2e8" />
 
 ## Hosted Version
 
-Try OpenSEO for free on our website. If you want to support the project, a hosted subscription is $10/month.
+The upstream project hosts a site at [openseo.so](https://openseo.so). This fork does not add its own hosted deployment.
 
-[openseo.so](https://openseo.so)
-
-## Why use OpenSEO?
+## Why use Alfred SEO?
 
 - Best in class MCP and AI Skills.
 - Modern, simple UI.
@@ -34,14 +36,16 @@ Try OpenSEO for free on our website. If you want to support the project, a hoste
 - Site Audits
 - AI Visibility
 
-## OpenSEO MCP & Agent Skills
+## Alfred SEO MCP & Agent Skills
 
-OpenSEO exposes an MCP server so AI agents like Claude Code, OpenClaw, and Hermes can use your SEO data directly. Agent Skills are reusable workflows that guide your agent through SEO tasks using the MCP.
+Alfred SEO exposes an MCP server so AI agents like Claude Code, OpenClaw, and Hermes can use your SEO data directly. Agent Skills are reusable workflows that guide your agent through SEO tasks using the MCP.
+
+Upstream setup guides:
 
 - [Set up ChatGPT web or desktop](https://openseo.so/docs/chatgpt) (works on Free and paid ChatGPT plans)
 - [Set up Codex](https://openseo.so/docs/codex-plugin)
-- [Set up OpenSEO MCP](https://openseo.so/docs/mcp)
-- [Set up OpenSEO Agent Skills](https://openseo.so/docs/skills/setup)
+- [Set up MCP](https://openseo.so/docs/mcp)
+- [Set up Agent Skills](https://openseo.so/docs/skills/setup)
 
 ## Self-Hosting
 
@@ -49,7 +53,7 @@ OpenSEO exposes an MCP server so AI agents like Claude Code, OpenClaw, and Herme
 
 EveryApp simplifies self hosting open source apps + personal software. It runs entirely in your Cloudflare account on their $5/month plan.
 
-It's also the company behind OpenSEO. OpenSEO actually started out because I was trying to do SEO for EveryApp. But, then people loved it so much that we paused EveryApp for a while. We've since relaunched it and think it's the best way to self host OpenSEO.
+The upstream install is documented at:
 
 https://everyapp.com/docs/apps/openseo
 
@@ -65,7 +69,7 @@ You need a DataForSEO API key to get SEO data, or a [treg](https://treg.to) acco
 
 ### Other options
 
-OpenSEO also supports two standalone self-hosting paths. Both use email and password accounts: the first visitor creates the admin account, teammates join from invitation links, and MCP clients (Claude, ChatGPT, Codex, Cursor) sign in with the same accounts.
+Alfred SEO also supports two standalone self-hosting paths. Both use email and password accounts: the first visitor creates the admin account, teammates join from invitation links, and MCP clients (Claude, ChatGPT, Codex, Cursor) sign in with the same accounts.
 
 - **Docker** - On your own server or computer, with a prebuilt image that is ready in seconds. Works with Compose-based platforms such as Coolify, Portainer and Dokploy. See [`docs/SELF_HOSTING_DOCKER.md`](./docs/SELF_HOSTING_DOCKER.md).
   - Running the older single-container image? It keeps getting updates; [move to the new setup](./docs/SELF_HOSTING_DOCKER.md#move-from-the-old-docker-image) when you are ready, data included.
@@ -73,16 +77,14 @@ OpenSEO also supports two standalone self-hosting paths. Both use email and pass
 
 For security-conscious setups, two advanced options replace the accounts with your own network controls:
 
-- **Cloudflare Access** in front of the Cloudflare deploy, so Cloudflare checks every request before it reaches OpenSEO. See [`docs/SELF_HOSTING_CLOUDFLARE.md`](./docs/SELF_HOSTING_CLOUDFLARE.md).
+- **Cloudflare Access** in front of the Cloudflare deploy, so Cloudflare checks every request before it reaches Alfred SEO. See [`docs/SELF_HOSTING_CLOUDFLARE.md`](./docs/SELF_HOSTING_CLOUDFLARE.md).
 - **No sign-in on Docker**, behind Tailscale, a private network or your own authenticating proxy. See [Without sign-in](./docs/SELF_HOSTING_DOCKER.md#without-sign-in-advanced).
 
 ## Costs
 
-OpenSEO needs a [DataForSEO](https://dataforseo.com/?aff=255379) API key so that you can get SEO data. You pay them directly when self hosting.
+Alfred SEO needs a [DataForSEO](https://dataforseo.com/?aff=255379) API key so that you can get SEO data. You pay them directly when self hosting.
 
-See [openseo.so/pricing](https://openseo.so/pricing)
-
-When you self host, your costs will be slightly lower than the estimates on our website. The way the hosted service makes money is by charging 28% extra for every request we make to DataForSEO.
+Upstream pricing notes: [openseo.so/pricing](https://openseo.so/pricing)
 
 ## Local Development
 
@@ -94,7 +96,7 @@ Creating clear issues is the best way to contribute.
 
 Read more here: [`.github/CONTRIBUTING.md`](./.github/CONTRIBUTING.md)
 
-We have this skill: `/simple-issue-description` which helps.
+The upstream repo includes this skill: `/simple-issue-description`.
 
 ```sh
 npx skills add every-app/open-seo --skill simple-issue-description
@@ -102,9 +104,6 @@ npx skills add every-app/open-seo --skill simple-issue-description
 
 ## Community
 
-Join Discord to chat: [Discord](https://discord.gg/c9uGs3cFXr)
+Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
 
-Follow along for updates:
-
-- Follow on X: https://x.com/bensenescu
-- Sign up for the mailing list on our website: [openseo.so](https://openseo.so)
+Upstream community Discord: [Discord](https://discord.gg/c9uGs3cFXr)

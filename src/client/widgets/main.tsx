@@ -91,7 +91,7 @@ function McpWidget() {
   return (
     <main className="space-y-4 p-4">
       <header className="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-3">
-        <span className="font-medium">OpenSEO</span>
+        <span className="font-medium">Alfred SEO</span>
         {appUrl && (
           <Button
             variant="ghost"
@@ -128,7 +128,7 @@ function EmbedWidgets({ page }: { page: EmbedPage }) {
   return (
     <main className="space-y-8 p-4">
       <header className="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-3">
-        <span className="font-medium">OpenSEO</span>
+        <span className="font-medium">Alfred SEO</span>
         <Button variant="ghost" onClick={() => window.location.reload()}>
           <RefreshCw />
           Refresh

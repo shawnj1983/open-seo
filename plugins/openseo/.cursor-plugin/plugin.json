@@ -1,11 +1,11 @@
 {
   "name": "openseo",
-  "displayName": "OpenSEO",
+  "displayName": "Alfred SEO",
   "version": "1.0.29",
   "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
   "author": {
-    "name": "Every App, Inc",
-    "email": "support@openseo.so"
+    "name": "Alfred Automations Hub",
+    "email": "alfredautomationhub.me@proton.me"
   },
   "homepage": "https://openseo.so",
   "repository": "https://github.com/every-app/open-seo",

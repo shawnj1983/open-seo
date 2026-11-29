@@ -17,7 +17,7 @@ const webPageLd = {
   url: toCanonicalUrl(PATH),
   dateModified: UPDATED,
   about: [
-    { "@type": "SoftwareApplication", name: "OpenSEO", url: SITE_URL },
+    { "@type": "SoftwareApplication", name: "Alfred SEO", url: SITE_URL },
     {
       "@type": "SoftwareApplication",
       name: "DataForSEO",

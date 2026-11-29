@@ -16,7 +16,7 @@ const PATH = "/ahrefs-alternative";
 const UPDATED = "2026-10-05";
 
 const comparison: ComparisonTableProps = {
-  columns: [{ name: "OpenSEO", highlight: true }, { name: "Ahrefs" }],
+  columns: [{ name: "Alfred SEO", highlight: true }, { name: "Ahrefs" }],
   rows: [
     {
       label: "Starting price",
@@ -158,7 +158,7 @@ const webPageLd = {
   url: toCanonicalUrl(PATH),
   dateModified: UPDATED,
   about: [
-    { "@type": "SoftwareApplication", name: "OpenSEO", url: SITE_URL },
+    { "@type": "SoftwareApplication", name: "Alfred SEO", url: SITE_URL },
     {
       "@type": "SoftwareApplication",
       name: "Ahrefs",

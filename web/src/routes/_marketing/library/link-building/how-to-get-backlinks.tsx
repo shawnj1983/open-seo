@@ -56,7 +56,7 @@ export const Route = createFileRoute(
         "How to Get Backlinks: Start From the Pages That Already Earn Them",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

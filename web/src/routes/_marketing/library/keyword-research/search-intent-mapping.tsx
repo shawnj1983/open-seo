@@ -44,7 +44,7 @@ export const Route = createFileRoute(
       title: "What Is Search Intent? Mapping Keywords Hot, Warm, and Cold",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

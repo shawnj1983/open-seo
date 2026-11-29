@@ -44,7 +44,7 @@ export const Route = createFileRoute(
       title: "What Are Long-Tail Keywords? How to Find and Use Them",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/_marketing/tools")({
       description:
         "Find competitor keywords, generate keyword ideas, and check backlinks, traffic, spam score, and domain age with OpenSEO’s free SEO tools. No signup.",
       path: "/tools",
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
       imageAlt: "OpenSEO free SEO tools",
     }),
   component: ToolsPage,

@@ -58,7 +58,7 @@ export const Route = createFileRoute(
         "Local Rank Tracking: Position Depends on Where the Searcher Stands",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

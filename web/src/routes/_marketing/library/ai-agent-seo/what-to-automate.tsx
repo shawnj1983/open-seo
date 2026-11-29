@@ -56,7 +56,7 @@ export const Route = createFileRoute(
       title: "What to Automate and What to Keep: the Dispatcher Rule",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

@@ -56,7 +56,7 @@ export const Route = createFileRoute(
       title: "Human in the Loop Content: the Brief Is the Job",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

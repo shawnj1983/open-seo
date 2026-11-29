@@ -92,7 +92,7 @@ export const Route = createFileRoute("/_marketing/features/mcp")({
       title: "SEO MCP Server: Keyword, SERP & Backlink Tools",
       description: mcpDescription,
       path: "/features/mcp",
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: McpPage,
 });

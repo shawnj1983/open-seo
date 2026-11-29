@@ -61,7 +61,7 @@ export const Route = createFileRoute(
       description:
         "Four competitive research strategies for finding who really ranks against you, measuring the gap honestly, and deciding what is worth taking. Each includes a workflow and an OpenSEO MCP prompt.",
       path: PATH,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: CompetitiveAnalysisLibraryPage,
 });

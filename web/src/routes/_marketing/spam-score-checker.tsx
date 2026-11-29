@@ -13,7 +13,7 @@ export const Route = createFileRoute("/_marketing/spam-score-checker")({
       description:
         "Check a domain's backlink spam score and see the spammiest links pointing at it. No signup, no email.",
       path: TOOL.path,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: SpamScoreCheckerPage,
 });

@@ -15,7 +15,7 @@
  */
 export default {
   id: "openseo",
-  name: "OpenSEO",
+  name: "Alfred SEO",
   description: "SEO research you pay for by use, not by the month.",
   icon: "/everyapp-icon.svg",
   // wrangler.jsonc's, so every build of OpenSEO runs on the same runtime.
