@@ -40,7 +40,7 @@ export function useMcpHost(): WidgetHost {
   const [hostError, setHostError] = useState<string>();
   const [notice, setNotice] = useState<string>();
   const { app, isConnected, error } = useApp({
-    appInfo: { name: "OpenSEO", version: "1.0.0" },
+    appInfo: { name: "Alfred SEO", version: "1.0.0" },
     capabilities: {},
     onAppCreated: (host) => {
       host.addEventListener("toolresult", (result) => {

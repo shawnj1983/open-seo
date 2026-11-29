@@ -1,7 +1,7 @@
 ---
 title: "Stop Your SEO Agent From Undoing Its Own Work: 5 Rules From Importivity"
 description: "Weekly 'fix my SEO' agent runs re-edit the same pages and undo last week's work. Importivity's CTO fixed it with five rules you can copy today."
-author: "Ben Senescu"
+author: "Alfred Automations Hub"
 date: "2026-10-15"
 ---
 

@@ -16,7 +16,7 @@ const PATH = "/semrush-alternative";
 const UPDATED = "2026-10-05";
 
 const comparison: ComparisonTableProps = {
-  columns: [{ name: "OpenSEO", highlight: true }, { name: "Semrush" }],
+  columns: [{ name: "Alfred SEO", highlight: true }, { name: "Semrush" }],
   rows: [
     {
       label: "Starting price",
@@ -152,7 +152,7 @@ const webPageLd = {
   url: toCanonicalUrl(PATH),
   dateModified: UPDATED,
   about: [
-    { "@type": "SoftwareApplication", name: "OpenSEO", url: SITE_URL },
+    { "@type": "SoftwareApplication", name: "Alfred SEO", url: SITE_URL },
     {
       "@type": "SoftwareApplication",
       name: "Semrush",

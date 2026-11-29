@@ -3,7 +3,7 @@
   "version": "1.0.29",
   "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
   "author": {
-    "name": "OpenSEO",
+    "name": "Alfred Automations Hub",
     "url": "https://openseo.so"
   },
   "homepage": "https://openseo.so",
@@ -23,10 +23,10 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "OpenSEO",
+    "displayName": "Alfred SEO",
     "shortDescription": "SEO made simple.",
-    "longDescription": "Get found on Google and recommended by AI.\n\nWith the OpenSEO plugin, ChatGPT can use SEO data and your saved project context to give advice tailored to your business.\n\nResearch keywords, analyze competitors and backlinks, run technical site audits, and track AI visibility directly in ChatGPT.",
-    "developerName": "OpenSEO",
+    "longDescription": "Get found on Google and recommended by AI.\n\nWith the Alfred SEO plugin, ChatGPT can use SEO data and your saved project context to give advice tailored to your business.\n\nResearch keywords, analyze competitors and backlinks, run technical site audits, and track AI visibility directly in ChatGPT.",
+    "developerName": "Alfred Automations Hub",
     "category": "Productivity",
     "capabilities": [
       "Keyword research",

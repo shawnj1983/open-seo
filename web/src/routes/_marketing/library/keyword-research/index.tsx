@@ -54,7 +54,7 @@ export const Route = createFileRoute("/_marketing/library/keyword-research/")({
       description:
         "Eight demand-discovery strategies drawn from interviews with working SEOs, each with a workflow and an OpenSEO MCP prompt for its data-backed steps.",
       path: PATH,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: KeywordResearchLibraryPage,
 });

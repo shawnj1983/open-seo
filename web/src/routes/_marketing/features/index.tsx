@@ -4,7 +4,7 @@ import { featureGroups } from "@/lib/feature-pages";
 import { buildPageSeo } from "@/lib/seo";
 
 const featuresDescription =
-  "Explore OpenSEO's open-source SEO tools for AI-agent workflows, Google Search Console MCP, keyword research, rank tracking, backlinks, site audits, competitor analysis, and AI visibility.";
+  "Explore Alfred SEO's open-source SEO tools for AI-agent workflows, Google Search Console MCP, keyword research, rank tracking, backlinks, site audits, competitor analysis, and AI visibility.";
 
 export const Route = createFileRoute("/_marketing/features/")({
   head: () =>
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/_marketing/features/")({
       title: "Features",
       description: featuresDescription,
       path: "/features",
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: FeaturesIndex,
 });

@@ -1,7 +1,7 @@
 ---
 title: "The 48-Hour Expert: What a Web Designer Sells When AI Builds the Site"
 description: "AI made the build fast, so web designer Matt Blake sells research. Here's how he learns a local client's market in 48 hours, and how to do it yourself."
-author: "Ben Senescu"
+author: "Alfred Automations Hub"
 date: "2026-10-15"
 ---
 

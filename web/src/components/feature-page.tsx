@@ -255,7 +255,7 @@ function buildFeatureJsonLd(page: FeaturePage) {
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: `OpenSEO ${page.eyebrow}`,
+      name: `Alfred SEO ${page.eyebrow}`,
       applicationCategory: "SEO",
       operatingSystem: "Web",
       url: toCanonicalUrl(path),
@@ -267,7 +267,7 @@ function buildFeatureJsonLd(page: FeaturePage) {
       },
       provider: {
         "@type": "Organization",
-        name: "OpenSEO",
+        name: "Alfred SEO",
         url: SITE_URL,
       },
     },

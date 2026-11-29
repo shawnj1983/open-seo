@@ -24,7 +24,7 @@ const webPageLd = {
     name: "Ahrefs",
     url: "https://ahrefs.com/",
   },
-  publisher: { "@type": "Organization", name: "OpenSEO", url: SITE_URL },
+  publisher: { "@type": "Organization", name: "Alfred SEO", url: SITE_URL },
 };
 
 export const Route = createFileRoute("/_marketing/ahrefs-pricing")({

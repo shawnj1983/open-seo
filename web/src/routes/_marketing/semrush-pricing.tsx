@@ -23,7 +23,7 @@ const webPageLd = {
     name: "Semrush",
     url: "https://www.semrush.com/",
   },
-  publisher: { "@type": "Organization", name: "OpenSEO", url: SITE_URL },
+  publisher: { "@type": "Organization", name: "Alfred SEO", url: SITE_URL },
 };
 
 export const Route = createFileRoute("/_marketing/semrush-pricing")({

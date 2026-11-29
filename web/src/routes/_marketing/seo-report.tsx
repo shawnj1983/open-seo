@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_marketing/seo-report")({
       description:
         "Enter your website and get a written SEO report by email: who your customer is, the keywords they search, who ranks for them, and the pages to build.",
       path: TOOL.path,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: SeoReportPage,
 });
@@ -50,7 +50,7 @@ const FAQS = [
   {
     question: "Can I keep my site out of this?",
     answer:
-      "Yes. The report reader obeys robots.txt under the name openseo-reports, and you can email support@openseo.so to stop reports about your site.",
+      "Yes. The report reader obeys robots.txt under the name openseo-reports, and you can email alfredautomationhub.me@proton.me to stop reports about your site.",
   },
 ];
 

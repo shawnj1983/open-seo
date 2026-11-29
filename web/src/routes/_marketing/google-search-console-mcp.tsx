@@ -15,7 +15,7 @@ const PATH = "/google-search-console-mcp";
 
 const comparison: ComparisonTableProps = {
   columns: [
-    { name: "OpenSEO", highlight: true },
+    { name: "Alfred SEO", highlight: true },
     { name: "DIY open-source repos" },
     { name: "Data-pipeline tools" },
   ],
@@ -80,7 +80,7 @@ const comparison: ComparisonTableProps = {
 const softwareApplicationLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "OpenSEO Google Search Console MCP",
+  name: "Alfred SEO Google Search Console MCP",
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
   url: toCanonicalUrl(PATH),
@@ -99,7 +99,7 @@ const softwareApplicationLd = {
   },
   provider: {
     "@type": "Organization",
-    name: "OpenSEO",
+    name: "Alfred SEO",
     url: SITE_URL,
   },
 };
@@ -110,7 +110,7 @@ export const Route = createFileRoute("/_marketing/google-search-console-mcp")({
       title: frontmatter.title,
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
       ogType: "article",
     }),
   component: GoogleSearchConsoleMcpPage,

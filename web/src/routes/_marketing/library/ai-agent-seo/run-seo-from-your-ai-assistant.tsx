@@ -55,7 +55,7 @@ export const Route = createFileRoute(
       title: "Run SEO From Your AI Assistant: the MCP Workflow",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

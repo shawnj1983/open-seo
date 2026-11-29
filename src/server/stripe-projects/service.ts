@@ -90,7 +90,7 @@ export async function linkAccount(input: {
     (await internalAdapter
       .createUser({
         email,
-        name: input.name?.trim() || email.split("@")[0] || "OpenSEO",
+        name: input.name?.trim() || email.split("@")[0] || "Alfred SEO",
         emailVerified: true,
       })
       .catch((error: unknown) => {

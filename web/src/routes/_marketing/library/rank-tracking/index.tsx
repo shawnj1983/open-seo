@@ -64,7 +64,7 @@ export const Route = createFileRoute("/_marketing/library/rank-tracking/")({
       description:
         "Four rank tracking strategies for people who report SEO upward without an SEO budget: pick the keywords, know where Search Console stops, track local positions properly, and write the report that gets read. Each includes a workflow and an OpenSEO MCP prompt.",
       path: PATH,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: RankTrackingLibraryPage,
 });

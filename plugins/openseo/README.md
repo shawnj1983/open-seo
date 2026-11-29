@@ -1,8 +1,10 @@
-# OpenSEO for Grok Bot and Cursor
+# Alfred SEO for Grok Bot and Cursor
 
-SEO made simple.
+SEO made simple. An Alfred Automations Hub product, forked from [every-app/open-seo](https://github.com/every-app/open-seo) under the MIT License.
 
-OpenSEO gives your agent real SEO data and guided workflows, so its advice is grounded in your website instead of generic recommendations.
+Alfred SEO gives your agent real SEO data and guided workflows, so its advice is grounded in your website instead of generic recommendations.
+
+Public contact: alfredautomationhub.me@proton.me.
 
 ## What you can do
 
@@ -14,7 +16,7 @@ OpenSEO gives your agent real SEO data and guided workflows, so its advice is gr
 - Work with Google Search Console and Analytics data
 - Research AI prompts and track brand mentions, citations, and competitors
 
-The plugin includes twelve skills that guide your agent through complete SEO workflows, plus the hosted OpenSEO MCP server for live data and project management.
+The plugin includes twelve skills that guide your agent through complete SEO workflows, plus the hosted Alfred SEO MCP server for live data and project management.
 
 ## Connect
 

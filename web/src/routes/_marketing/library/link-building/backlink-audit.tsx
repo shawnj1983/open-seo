@@ -50,7 +50,7 @@ export const Route = createFileRoute(
       title: "The Backlink Audit: Sort by First Seen, Then by Relevance",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

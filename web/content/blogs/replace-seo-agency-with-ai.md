@@ -1,7 +1,7 @@
 ---
 title: "How Importivity Replaced Its $3,000-a-Month SEO Agency With an OpenSEO Fork"
 description: "Importivity's CTO forked OpenSEO and built a content engine on top of it. Organic clicks grew about 7x in six months, and they stopped paying their SEO agency."
-author: "Ben Senescu"
+author: "Alfred Automations Hub"
 date: "2026-10-15"
 ---
 

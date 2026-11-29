@@ -1,7 +1,7 @@
 ---
 title: "SEO for Personal Brands: Turning Years of Content Into Google and ChatGPT Traffic"
 description: "Most solopreneurs and personal brands already have the content to rank. Here's how Adam Cortez's agency used OpenSEO and Claude to get a coach's podcasts and posts back into Google and cited by ChatGPT."
-author: "Ben Senescu"
+author: "Alfred Automations Hub"
 date: "2026-10-22"
 ---
 

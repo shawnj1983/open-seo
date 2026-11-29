@@ -55,7 +55,7 @@ export const Route = createFileRoute(
       title: "Which Keywords to Track, and How Many",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

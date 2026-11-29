@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_marketing/backlink-checker")({
       description:
         "Check backlinks for any domain: referring domains, top backlinks, anchor text, and follow status. Instant results, no signup, no email.",
       path: TOOL.path,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: BacklinkCheckerPage,
 });

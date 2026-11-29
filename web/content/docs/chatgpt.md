@@ -93,7 +93,7 @@ The OpenSEO plugin also includes SEO skills, such as SEO Audit. The `@` menu sho
 | Codex works, but chatgpt.com cannot find OpenSEO        | Connect ChatGPT web separately. It does not read your desktop Codex configuration.                                                                                                                           |
 | You have no projects                                    | An empty project list still confirms the connection. Create a project in OpenSEO when you are ready to start research.                                                                                       |
 
-If setup still fails, contact [support@openseo.so](mailto:support@openseo.so) with your ChatGPT plan, web or desktop version, the step that failed, and the error message. Do not include passwords, API keys, or sign-in codes.
+If setup still fails, contact [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me) with your ChatGPT plan, web or desktop version, the step that failed, and the error message. Do not include passwords, API keys, or sign-in codes.
 
 ## Update OpenSEO
 

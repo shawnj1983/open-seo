@@ -54,7 +54,7 @@ export const Route = createFileRoute("/_marketing/library/link-building/")({
       description:
         "Three link building strategies from practitioners who build links for a living: audit a backlink profile without trusting the score, report referring domains instead of backlinks, and earn links from the pages that already get them. Each includes a workflow and an OpenSEO MCP prompt.",
       path: PATH,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: LinkBuildingLibraryPage,
 });

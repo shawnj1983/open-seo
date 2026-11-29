@@ -55,7 +55,7 @@ export const Route = createFileRoute(
       title: "Referring Domains, Not Backlinks: the Count That Moves Rankings",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

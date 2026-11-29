@@ -20,13 +20,13 @@ export const Route = createFileRoute("/blogs/$")({
     const data = loaderData as
       | { title?: string; description?: string; url?: string }
       | undefined;
-    const title = data?.title ?? "OpenSEO Blog";
+    const title = data?.title ?? "Alfred SEO Blog";
     const description = data?.description;
     return buildPageSeo({
       title,
       description,
       path: data?.url ?? "/blogs",
-      titleSuffix: "OpenSEO Blog",
+      titleSuffix: "Alfred SEO Blog",
       ogType: "article",
     });
   },
@@ -112,7 +112,6 @@ function BlogPost() {
 
 // Keyed by the `author` name in blog frontmatter.
 const authorXUrls = new Map([
-  ["Ben Senescu", "https://x.com/bensenescu"],
   ["Carter Smith", "https://x.com/carterwsmith"],
   ["Jeremy Rivera", "https://x.com/JeremyRiveraSEO"],
   ["Sohan Bhat", "https://x.com/sohanbhat2324"],

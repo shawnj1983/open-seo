@@ -55,7 +55,7 @@ export const Route = createFileRoute(
       title: "Index Bloat: When the Fix Is Deleting Pages",
       description: frontmatter.description,
       path: PATH,
-      titleSuffix: "OpenSEO Library",
+      titleSuffix: "Alfred SEO Library",
       ogType: "article",
     }),
   component: () => (

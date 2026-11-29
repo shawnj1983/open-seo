@@ -59,7 +59,7 @@ export const Route = createFileRoute("/_marketing/library/site-audit/")({
       description:
         "Three site audit strategies for turning a crawl into scheduled work: triage by severity, report it so it gets approved, and decide what to delete. Each includes a workflow and an OpenSEO MCP prompt.",
       path: PATH,
-      titleSuffix: "OpenSEO",
+      titleSuffix: "Alfred SEO",
     }),
   component: SiteAuditLibraryPage,
 });

@@ -187,7 +187,7 @@ function buildToolJsonLd(tool: FreeTool, faqs: ToolFaq[]) {
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: `OpenSEO ${tool.name}`,
+      name: `Alfred SEO ${tool.name}`,
       applicationCategory: "SEO",
       operatingSystem: "Web",
       url: toCanonicalUrl(tool.path),
@@ -199,7 +199,7 @@ function buildToolJsonLd(tool: FreeTool, faqs: ToolFaq[]) {
       },
       provider: {
         "@type": "Organization",
-        name: "OpenSEO",
+        name: "Alfred SEO",
         url: SITE_URL,
       },
     },
