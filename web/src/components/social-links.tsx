@@ -1,7 +1,7 @@
 const socialLinks = [
   {
-    label: "alfredaihub@proton.me",
-    href: "mailto:alfredaihub@proton.me",
+    label: "alfredautomationhub.me@proton.me",
+    href: "mailto:alfredautomationhub.me@proton.me",
   },
 ];
 

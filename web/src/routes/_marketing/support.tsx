@@ -3,8 +3,8 @@ import { useState } from "react";
 import { buildPageSeo } from "@/lib/seo";
 import { SocialLinks } from "@/components/social-links";
 
-const SUPPORT_EMAIL = "alfredaihub@proton.me";
-const PRIVACY_EMAIL = "alfredaihub@proton.me";
+const SUPPORT_EMAIL = "alfredautomationhub.me@proton.me";
+const PRIVACY_EMAIL = "alfredautomationhub.me@proton.me";
 const DISCORD_URL = "https://discord.gg/c9uGs3cFXr";
 const GITHUB_ISSUES_URL = "https://github.com/every-app/open-seo/issues";
 

@@ -25,7 +25,7 @@ export function googleAuthErrorCopy(
       return {
         title: "This account is being deleted",
         description:
-          "You asked us to delete this account, so it can't be signed in to. To keep it, email alfredaihub@proton.me before the deletion date.",
+          "You asked us to delete this account, so it can't be signed in to. To keep it, email alfredautomationhub.me@proton.me before the deletion date.",
       };
     // Sign-in with Google or ChatGPT reached an existing account it may not
     // be attached to: the provider hasn't verified the email, or the account

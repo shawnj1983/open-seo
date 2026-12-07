@@ -10,7 +10,7 @@ Alfred SEO is a fork of [every-app/open-seo](https://github.com/every-app/open-s
 
 Connect with any agent like Claude Code, OpenClaw or Hermes. Pre-built skills are included, and you can build your own to tailor Alfred SEO to your needs.
 
-Public contact: [alfredaihub@proton.me](mailto:alfredaihub@proton.me).
+Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
 
 <img width="100%" alt="Alfred SEO keyword research" src="https://github.com/user-attachments/assets/8ebdc439-3e72-41ab-8bde-8cda771ef2e8" />
 
@@ -104,6 +104,6 @@ npx skills add every-app/open-seo --skill simple-issue-description
 
 ## Community
 
-Public contact: [alfredaihub@proton.me](mailto:alfredaihub@proton.me).
+Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
 
 Upstream community Discord: [Discord](https://discord.gg/c9uGs3cFXr)
