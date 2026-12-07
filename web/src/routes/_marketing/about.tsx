@@ -6,7 +6,7 @@ import AboutContent, {
 } from "../../../content/marketing/about.mdx";
 import { buildPageSeo } from "@/lib/seo";
 
-const CONTACT_EMAIL = "alfredautomationhub.me@proton.me";
+const CONTACT_EMAIL = "alfredaihub@proton.me";
 
 export const Route = createFileRoute("/_marketing/about")({
   head: () =>

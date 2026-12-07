@@ -50,7 +50,7 @@ const FAQS = [
   {
     question: "Can I keep my site out of this?",
     answer:
-      "Yes. The report reader obeys robots.txt under the name openseo-reports, and you can email alfredautomationhub.me@proton.me to stop reports about your site.",
+      "Yes. The report reader obeys robots.txt under the name openseo-reports, and you can email alfredaihub@proton.me to stop reports about your site.",
   },
 ];
 

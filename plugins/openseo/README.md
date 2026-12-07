@@ -4,7 +4,7 @@ SEO made simple. An Alfred Automations Hub product, forked from [every-app/open-
 
 Alfred SEO gives your agent real SEO data and guided workflows, so its advice is grounded in your website instead of generic recommendations.
 
-Public contact: alfredautomationhub.me@proton.me.
+Public contact: alfredaihub@proton.me.
 
 ## What you can do
 
